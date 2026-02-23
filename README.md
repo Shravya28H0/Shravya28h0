@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **Shravya28H0/Shravya28h0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -22,14 +21,19 @@ Here are some ideas to get you started:
 <h3 align="center">A passionate Full Stack Developer</h3>
 
 <p align="center">
-  <a href="https://github.com/Shravya28h0" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-black?style=flat&logo=github" />
+  <a href="https://www.linkedin.com/in/shravya-mende" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin" />
+  </a>
+  <a href="https://shravya28h0.github.io/my-portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-orange?style=flat&logo=google-chrome" />
   </a>
 </p>
 
 <hr>
 
 <h2 align="center">Languages • Frameworks • Tools</h2>
+
+<br>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,mysql,js,react,nodejs,express,mongodb,html,css,git,github" />
