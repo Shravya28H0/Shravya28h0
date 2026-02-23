@@ -14,3 +14,31 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=Shravya28h0&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
+
+<h1 align="center">Hi 👋, I'm Mende Shravya</h1>
+<h3 align="center">A passionate Full Stack Developer</h3>
+
+<p align="center">
+  <a href="https://github.com/Shravya28h0" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-black?style=flat&logo=github" />
+  </a>
+</p>
+
+<hr>
+
+<h2 align="center">Languages • Frameworks • Tools</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,react,nodejs,express,mongodb,python,html,css,git,github" />
+</p>
+
+<hr>
+
+<h2 align="center">🌟 My LeetCode Profile</h2>
+
+<p align="center">
+  <img src="https://leetcard.jacoblin.cool/22881A05H0?theme=dark&font=Karma" />
+</p>
