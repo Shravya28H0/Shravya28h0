@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 <h3 align="center">A passionate Full Stack Developer</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shravya-mende" target="_blank">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin" />
   </a>
   <a href="https://shravya28h0.github.io/my-portfolio/" target="_blank">
