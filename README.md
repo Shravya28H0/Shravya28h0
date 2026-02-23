@@ -32,9 +32,8 @@ Here are some ideas to get you started:
 <h2 align="center">Languages • Frameworks • Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,react,nodejs,express,mongodb,python,html,css,git,github" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,js,react,nodejs,express,mongodb,html,css,git,github" />
 </p>
-
 <hr>
 
 <h2 align="center">🌟 My LeetCode Profile</h2>
