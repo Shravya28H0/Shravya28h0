@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 </p>
 
 <h1 align="center">Hi 👋, I'm Mende Shravya</h1>
-<h3 align="center">A passionate Full Stack Developer</h3>
+<h3 align="center">A curious developer who learns by building real-world projects</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shravya-mende" target="_blank">
